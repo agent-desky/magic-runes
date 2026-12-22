@@ -7,47 +7,65 @@
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
     <title>Magic Runes</title>
-    <script type="module" crossorigin src="./assets/index-DvJrs6ar.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-DleSpTgX.css">
+    <script type="module" crossorigin src="./assets/index-DVrbggSs.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/mage-Ds21KHbN.js">
+    <link rel="stylesheet" crossorigin href="./assets/index-D6V8jjgp.css">
   </head>
   <body>
-    <header>
-      <div class="bars">
-        <div><i>♥</i><meter id="hp" max="100"></meter><b id="health"></b></div>
-        <div><i>♦</i><meter id="mp" max="100"></meter><b id="mana"></b></div>
-      </div>
-      <div class="score">
-        <span id="wave"></span><strong id="timer"></strong
-        ><span id="kills"></span>
-      </div>
-      <nav>
-        <button id="sandbox" aria-label="Sandbox">
-          <svg viewBox="0 0 24 24">
-            <path
-              d="M8 3h8m-6 0v7L4 20q0 1 1 1h14q1 0 1-1L14 10V3M8 14h8"
-            /></svg
-          ><span>Sandbox</span></button
-        ><button id="pause" aria-label="Pause or resume">Ⅱ</button
-        ><button id="reset" aria-label="Restart" title="Restart">↻</button>
-      </nav>
-    </header>
+    <canvas aria-hidden="true"></canvas>
     <main>
-      <canvas></canvas>
-      <div id="progress"></div>
-      <button hidden id="release"></button>
-      <div id="hint"></div>
-      <div id="feedback"></div>
+      <svg
+        class="crest"
+        viewBox="0 0 300 60"
+        aria-hidden="true"
+        fill="none"
+        stroke="currentColor"
+      >
+        <path d="M0 32h110l9-5 9 5-9 5-9-5m190 0H190l-9-5-9 5 9 5 9-5" />
+        <path
+          d="M150 3l7 22 17 7-17 6-7 19-7-19-17-6 17-7Z"
+          fill="currentColor"
+        />
+        <path d="M150 16l4 16-4 12-4-12Z" fill="#402a52" />
+        <circle cx="150" cy="32" r="17" />
+      </svg>
+      <h1>Magic Runes</h1>
+      <nav aria-label="Games">
+        <a href="./games/mage/" aria-label="Play Mage Survival">
+          <svg
+            class="book"
+            viewBox="0 0 48 48"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linejoin="round"
+            aria-hidden="true"
+          >
+            <path
+              d="M24 17Q14 10 5 12v23q10-2 19 4 9-6 19-4V12q-10-2-19 5v22M5 16H2v23q11-2 22 3 11-5 22-3V16h-3M10 19l9 2m-9 3 9 2m-9 3 6 1"
+            />
+            <path
+              d="M34 17l1.8 6L40 25l-4.2 1.5L34 32l-1.6-5.5L28 25l4.4-2Z"
+              fill="currentColor"
+              stroke="none"
+            />
+            <path d="M23 1v9M14 4l4 6M33 4l-4 6" />
+          </svg>
+          <span
+            >Mage Survival<small
+              >Draw spells, set traps and survive the horde.</small
+            ></span
+          >
+          <svg
+            class="play"
+            viewBox="0 0 20 24"
+            fill="currentColor"
+            aria-hidden="true"
+          >
+            <path d="M3 2L19 12 3 22Z" />
+          </svg>
+        </a>
+      </nav>
     </main>
-    <footer>
-      <div id="slots"></div>
-      <button id="edit" aria-label="Program spells">
-        <svg viewBox="0 0 24 24">
-          <path
-            d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15M5 9l4 1M5 13l4 1M19 9l-4 1M19 13l-4 1"
-          /></svg
-        ><span>Program spells</span>
-      </button>
-    </footer>
-    <dialog></dialog>
   </body>
 </html>

@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>Mage Survival · Magic Runes</title>
+    <script type="module" crossorigin src="../../assets/index-MTeOvuuD.js"></script>
+    <link rel="modulepreload" crossorigin href="../../assets/mage-Ds21KHbN.js">
+    <link rel="stylesheet" crossorigin href="../../assets/index-BjACvkWw.css">
+  </head>
+  <body>
+    <header>
+      <div class="bars">
+        <div><i>♥</i><meter id="hp" max="100"></meter><b id="health"></b></div>
+        <div><i>♦</i><meter id="mp" max="100"></meter><b id="mana"></b></div>
+      </div>
+      <div class="score">
+        <span id="wave"></span><strong id="timer"></strong
+        ><span id="kills"></span>
+      </div>
+      <nav>
+        <button id="sandbox" aria-label="Sandbox">
+          <svg viewBox="0 0 24 24">
+            <path
+              d="M8 3h8m-6 0v7L4 20q0 1 1 1h14q1 0 1-1L14 10V3M8 14h8"
+            /></svg
+          ><span>Sandbox</span></button
+        ><button id="pause" aria-label="Pause or resume">Ⅱ</button
+        ><button id="reset" aria-label="Restart" title="Restart">↻</button>
+      </nav>
+    </header>
+    <main>
+      <a id="home" hidden href="../../">← Main menu</a>
+      <canvas></canvas>
+      <div id="progress"></div>
+      <button hidden id="release"></button>
+      <div id="hint"></div>
+      <div id="feedback"></div>
+    </main>
+    <footer>
+      <div id="slots"></div>
+      <button id="edit" aria-label="Program spells">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15M5 9l4 1M5 13l4 1M19 9l-4 1M19 13l-4 1"
+          /></svg
+        ><span>Program spells</span>
+      </button>
+    </footer>
+    <dialog></dialog>
+  </body>
+</html>
