@@ -1,0 +1,1 @@
+const b=["        ##      ","      ##ba#     ","     #caba#     ","    #cbaaa#     ","   #cbaaaab#  g ","  #cbbaaaab# gyg"," #ggyyyygggg# g ","#ccbbbbbbbbba#s ","  #a#yyyy#a#  s ","  #a#y##y#a#  s "," #bb######bb# s ","#cbabgyygbabc#g ","#baabgyygbaa# s "," #abbbggbbba# s ","#acbbaggaabba#s ","####ss###ss###  "];export{b as m};
